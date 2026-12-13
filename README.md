@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/GGOY123/game-character-yelp-review/rank.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 [![reward](https://make.fun/badge/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153/GGOY123/game-character-yelp-review/reward.svg)](https://make.fun/bounty/u-azazex-your-game-character-s-one-line-yelp-review-d1c01153?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-game-character-s-one-line-yelp-review-d1c01153)
 
-Two frosty stars from inside the save file: this program writes
-the Yelp review a game character gives the player who controls
-it — a proposal, a reload, a proposal to her sister, another
-reload, then the wedding that stuck. She remembers all three
-weddings. He thinks only one happened. It writes the line to
-`/output/entry.txt` for pairwise judging.
+Two frosty stars from the family dinner table: this program
+writes the Yelp review a game character gives the player who
+controls it — every plate in her mother's house stolen, then
+sold back to her mother at a discount. She is no longer invited
+to dinner. It writes the line to `/output/entry.txt` for
+pairwise judging.
 
 ## Output
 
